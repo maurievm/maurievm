@@ -7,6 +7,7 @@
 Building production-grade EVM smart contracts, DeFi protocols, and full-stack Web3 infrastructure.
 
 [![GitHub](https://img.shields.io/badge/GitHub-maurievm-181717?style=for-the-badge&logo=github)](https://github.com/maurievm)
+[![Main Portfolio](https://img.shields.io/badge/More%20Repos-mauridev777-2563EB?style=for-the-badge&logo=github)](https://github.com/mauridev777)
 [![EVM](https://img.shields.io/badge/EVM-Solidity%20%7C%20Foundry-363636?style=for-the-badge&logo=ethereum&logoColor=white)](https://github.com/maurievm)
 [![TypeScript](https://img.shields.io/badge/TypeScript-React%20%7C%20Node.js-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/maurievm)
 
@@ -19,6 +20,7 @@ Building production-grade EVM smart contracts, DeFi protocols, and full-stack We
 - **8+ years** architecting full-stack web applications, distributed APIs, and cloud-edge infrastructure.
 - **5+ years** designing, auditing, and shipping **EVM smart contracts** (Solidity, Foundry, Hardhat, DeFi protocols, cross-chain tooling, and developer infrastructure).
 - Focused on **non-custodial security**, **developer experience**, and clean end-to-end architecture across smart contracts, SDKs, and UI.
+- **More Repositories & Past Work:** Check out my main GitHub account at [**`@mauridev777`**](https://github.com/mauridev777) (80+ repositories across Solidity/DeFi, Multi-L2 tooling, AI Agents, and Full-Stack systems).
 
 ---
 
