@@ -32,13 +32,3 @@ Building production-grade EVM smart contracts, DeFi protocols, and full-stack We
 | **Frontend (8+ yrs)** | TypeScript, React, Next.js, Vite, Tailwind CSS |
 | **Backend & Edge** | Node.js, Cloudflare Workers & Pages, PostgreSQL, Redis, Docker |
 | **Other Ecosystems** | Cardano (Aiken, Plutus V3, MeshJS, CIP-30) |
-
----
-
-### GitHub Activity
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=maurievm&theme=tokyonight&hide_border=true)
-
-</div>
